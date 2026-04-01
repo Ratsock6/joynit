@@ -8,10 +8,10 @@
 
 | Repo | Description | Stack |
 |------|-------------|-------|
-| [joynit](https://github.com/toi/joynit) | Hub central — doc, roadmap, issues globales | — |
-| [joynit-backend](https://github.com/toi/joynit-backend) | API REST | NestJS · PostgreSQL · Prisma |
-| [joynit-mobile](https://github.com/toi/joynit-mobile) | Application mobile | React Native · Expo |
-| [joynit-admin](https://github.com/toi/joynit-admin) | Panel d'administration | AdminJS |
+| [joynit](https://github.com/Ratsock6/joynit) | Hub central — doc, roadmap, issues globales | — |
+| [joynit-backend](https://github.com/Ratsock6/joynit-backend) | API REST | NestJS · PostgreSQL · Prisma |
+| [joynit-mobile](https://github.com/Ratsock6/joynit-mobile) | Application mobile | React Native · Expo |
+| [joynit-admin](https://github.com/Ratsock6/joynit-admin) | Panel d'administration | AdminJS |
 
 ---
 
@@ -53,4 +53,4 @@ Langue maître : **Français** → Anglais dans une seconde phase.
 
 ## 📋 Roadmap
 
-Voir les [GitHub Projects](https://github.com/toi/joynit/projects) pour le backlog et la roadmap MVP.
+Voir les [GitHub Projects](https://github.com/Ratsock6/joynit/projects) pour le backlog et la roadmap MVP.

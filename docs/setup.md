@@ -18,9 +18,9 @@ npm install -g pnpm
 ## Cloner les repos
 
 ```bash
-git clone https://github.com/toi/joynit-backend
-git clone https://github.com/toi/joynit-mobile
-git clone https://github.com/toi/joynit-admin
+git clone https://github.com/Ratsock6/joynit-backend
+git clone https://github.com/Ratsock6/joynit-mobile
+git clone https://github.com/Ratsock6/joynit-admin
 ```
 
 ## Setup backend
